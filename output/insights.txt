@@ -1,0 +1,38 @@
+====================================================
+           PERSONAL FINANCE SPENDING INSIGHTS       
+====================================================
+Total Transactions : 14
+Total Income       : Rs.8500.00
+Total Expense      : Rs.4890.00
+Net Balance        : Rs.3610.00
+
+--- NumPy Expense Statistics ---
+Number of Expenses : 11
+Average (Mean)     : Rs.444.55
+Std Deviation      : Rs.205.62
+Lowest Expense     : Rs.180.00
+Highest Expense    : Rs.900.00
+
+--- Category Breakdown (Sorted Highest to Lowest) ---
+  - Food           : Rs. 1820.00 (37.2%)
+  - Books          : Rs.  950.00 (19.4%)
+  - Shopping       : Rs.  900.00 (18.4%)
+  - Entertainment  : Rs.  800.00 (16.4%)
+  - Travel         : Rs.  420.00 (8.6%)
+
+Highest Spending Category : Food (Rs.1820.00)
+Lowest Spending Category  : Travel (Rs.420.00)
+
+--- Top 3 Largest Expenses ---
+  1. 2026-11-12 | Shopping | Rs.900.00 (New earphones)
+  2. 2026-11-05 | Books | Rs.650.00 (Python reference book)
+  3. 2026-11-25 | Food | Rs.600.00 (Hostel mess extras)
+
+--- Budget Status ---
+  - Food           : Spent Rs.1820.00 / Limit Rs.1500.00 -> EXCEEDED by Rs.320.00
+  - Travel         : Spent Rs.420.00 / Limit Rs.500.00 -> WARNING (80%+ used)
+  - Books          : Spent Rs.950.00 / Limit Rs.1200.00 -> OK (Within limit)
+  - Entertainment  : Spent Rs.800.00 / Limit Rs.900.00 -> WARNING (80%+ used)
+  - Shopping       : Spent Rs.900.00 / Limit Rs.1000.00 -> WARNING (80%+ used)
+
+====================================================

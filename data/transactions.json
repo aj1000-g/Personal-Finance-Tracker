@@ -1,0 +1,100 @@
+[
+    {
+        "date": "2026-11-01",
+        "type": "Income",
+        "category": "Allowance",
+        "amount": 5000,
+        "description": "Monthly pocket money"
+    },
+    {
+        "date": "2026-11-02",
+        "type": "Expense",
+        "category": "Food",
+        "amount": 250,
+        "description": "College canteen lunch"
+    },
+    {
+        "date": "2026-11-03",
+        "type": "Expense",
+        "category": "Travel",
+        "amount": 180,
+        "description": "Metro card recharge"
+    },
+    {
+        "date": "2026-11-05",
+        "type": "Expense",
+        "category": "Books",
+        "amount": 650,
+        "description": "Python reference book"
+    },
+    {
+        "date": "2026-11-07",
+        "type": "Income",
+        "category": "Freelance",
+        "amount": 1500,
+        "description": "Poster design work"
+    },
+    {
+        "date": "2026-11-08",
+        "type": "Expense",
+        "category": "Food",
+        "amount": 420,
+        "description": "Dinner with friends"
+    },
+    {
+        "date": "2026-11-10",
+        "type": "Expense",
+        "category": "Entertainment",
+        "amount": 350,
+        "description": "Movie ticket"
+    },
+    {
+        "date": "2026-11-12",
+        "type": "Expense",
+        "category": "Shopping",
+        "amount": 900,
+        "description": "New earphones"
+    },
+    {
+        "date": "2026-11-15",
+        "type": "Expense",
+        "category": "Food",
+        "amount": 550,
+        "description": "Snacks and coffee"
+    },
+    {
+        "date": "2026-11-18",
+        "type": "Expense",
+        "category": "Travel",
+        "amount": 240,
+        "description": "Auto and bus fare"
+    },
+    {
+        "date": "2026-11-20",
+        "type": "Income",
+        "category": "Allowance",
+        "amount": 2000,
+        "description": "Extra project allowance"
+    },
+    {
+        "date": "2026-11-22",
+        "type": "Expense",
+        "category": "Books",
+        "amount": 300,
+        "description": "Notebooks and pens"
+    },
+    {
+        "date": "2026-11-25",
+        "type": "Expense",
+        "category": "Food",
+        "amount": 600,
+        "description": "Hostel mess extras"
+    },
+    {
+        "date": "2026-11-28",
+        "type": "Expense",
+        "category": "Entertainment",
+        "amount": 450,
+        "description": "Weekend gaming cafe"
+    }
+]
